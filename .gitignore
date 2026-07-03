@@ -1,0 +1,36 @@
+# Build outputs
+**/target/
+**/target/**
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven local files
+.mvn/wrapper/maven-wrapper.jar
+
+# Log files
+*.log
+**/logs/
+
+# IDE/Editor specific files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# User uploads and local application files
+**/uploads/
+**/uploads/**
+
+# Temporary files
+/civiclink1
